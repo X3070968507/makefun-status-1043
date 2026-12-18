@@ -5,8 +5,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Day three of the five-minute task: my ETA keeps getting renewed, "
-    "and the task now lists me as its emergency contact."
+    "Day three of the five-minute task: my ETA has been renewed so many "
+    "times the library fined it, and the task now lists me as its "
+    "emergency contact."
 )
 
 
